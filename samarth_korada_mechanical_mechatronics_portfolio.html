@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samarth Korada | Mechanical &amp; Mechatronics Engineering</title>
+  <meta name="description" content="Engineering portfolio of Samarth Korada — Mechanical, Electrical, and Robotics Engineering. Poolesville High School SMCS Magnet Program." />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            bgBase: '#09090b',
+            bgCard: '#111318',
+            bgElevated: '#181b22',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle engineering blueprint dot grid background */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    /* Custom scrollbar for dark mode */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3f3f46;
+    }
+  </style>
+</head>
+<body class="bg-bgBase text-zinc-100 font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200 bg-grid-pattern">
+
+  <!-- =====================================================================
+       QUICK DEPLOYMENT & CUSTOMIZATION GUIDE FOR SAMARTH:
+       1. CONTACT LINKS: Search for "samarth@example.com", "github.com/yourusername",
+          and "resume.pdf" below to plug in your real links & resume file.
+       2. SWAPPING IN REAL PHOTOS / CAD RENDERS:
+          Each project card has a <div class="project-media ..."> block containing
+          a custom schematic SVG. To replace one with a real photo or Onshape render:
+          - Put your image (e.g., "arm-cad.png") in the same folder as index.html.
+          - Replace the <svg>...</svg> inside that card with:
+            <img src="arm-cad.png" alt="5-DOF Cycloidal Robotic Arm" class="w-full h-full object-cover" />
+          - Remove the "UPLOAD PHOTO / CAD RENDER" badge span if desired.
+  ====================================================================== -->
+
+  <!-- Top Sticky Navigation -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-bgBase/80 border-b border-zinc-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center font-mono text-sm font-semibold text-cyan-400 group-hover:bg-cyan-500/20 transition">
+          SK
+        </span>
+        <span class="font-semibold tracking-tight text-zinc-100">Samarth Korada</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#experience" class="hover:text-cyan-400 transition">Experience &amp; Leadership</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">Skills &amp; Tools</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+      </nav>
+
+      <!-- Quick Resume CTA in Header -->
+      <div class="flex items-center gap-2">
+        <a href="#contact" class="px-3.5 py-1.5 rounded-lg text-xs font-mono font-medium bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-700/80 transition">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6">
+
+    <!-- ===================================================================
+         HERO SECTION
+    ==================================================================== -->
+    <section class="pt-14 pb-16 sm:pt-20 sm:pb-20 border-b border-zinc-800/80">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 font-mono text-xs mb-6">
+        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+        Poolesville HS SMCS Magnet &bull; Germantown, MD
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-4">
+        Samarth Korada
+      </h1>
+
+      <p class="text-lg sm:text-xl font-mono text-amber-400/95 mb-5">
+        Mechanical &amp; Mechatronics Engineering | Robotics &amp; Embedded Systems
+      </p>
+
+      <p class="max-w-2xl text-zinc-300 text-base sm:text-lg leading-relaxed mb-8">
+        Junior in the Science, Math, and Computer Science (SMCS) Magnet Program at Poolesville High School. Designing custom gearboxes, autonomous robotics mechanisms, and embedded hardware prototypes.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#projects" class="px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 font-semibold text-sm transition shadow-lg shadow-cyan-500/15 flex items-center gap-2">
+          <span>View Projects</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+
+        <!-- TODO: Replace href="resume.pdf" with your hosted resume PDF link -->
+        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-100 border border-zinc-700 font-medium text-sm transition flex items-center gap-2">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Resume (PDF)</span>
+        </a>
+
+        <!-- TODO: Replace with your GitHub profile URL -->
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-100 border border-zinc-700 font-medium text-sm transition flex items-center gap-2">
+          <svg class="w-4 h-4 text-zinc-300" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <!-- TODO: Update mailto:samarth@example.com with your real email -->
+        <a href="mailto:samarth@example.com" title="Update email address in index.html" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-100 border border-zinc-700 font-medium text-sm transition flex items-center gap-2">
+          <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>Email</span>
+        </a>
+      </div>
+
+      <!-- Quick Highlight Metrics Bar -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-12">
+        <div class="p-4 rounded-xl bg-bgCard border border-zinc-800/90">
+          <div class="font-mono text-xl sm:text-2xl font-bold text-cyan-400">3rd Place</div>
+          <div class="text-xs text-zinc-400 mt-1">FIRST Worlds Design Award</div>
+        </div>
+        <div class="p-4 rounded-xl bg-bgCard border border-zinc-800/90">
+          <div class="font-mono text-xl sm:text-2xl font-bold text-amber-400">$550K+</div>
+          <div class="text-xs text-zinc-400 mt-1">County STEM Funding Secured</div>
+        </div>
+        <div class="p-4 rounded-xl bg-bgCard border border-zinc-800/90">
+          <div class="font-mono text-xl sm:text-2xl font-bold text-cyan-400">5-DOF</div>
+          <div class="text-xs text-zinc-400 mt-1">Cycloidal Lab Manipulator</div>
+        </div>
+        <div class="p-4 rounded-xl bg-bgCard border border-zinc-800/90">
+          <div class="font-mono text-xl sm:text-2xl font-bold text-amber-400">40%</div>
+          <div class="text-xs text-zinc-400 mt-1">Drivetrain Mass Reduction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FEATURED PROJECTS SECTION (2-Column Responsive Grid)
+    ==================================================================== -->
+    <section id="projects" class="py-16 border-b border-zinc-800/80">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-3">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-wider text-cyan-400">01 // Hardware &amp; Software Builds</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Featured Engineering Projects</h2>
+        </div>
+        <p class="text-xs font-mono text-zinc-400">Click any project for full technical specifications &rarr;</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- PROJECT 1: 5-DOF Cycloidal Robotic Arm -->
+        <article class="group rounded-2xl bg-bgCard border border-zinc-800 hover:border-cyan-500/50 transition-all duration-200 flex flex-col overflow-hidden shadow-xl shadow-black/20">
+          <!-- Schematic / CAD Placeholder Container (Swap <img> here) -->
+          <div class="project-media relative h-52 bg-zinc-950 border-b border-zinc-800 flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-md bg-zinc-900/90 border border-zinc-700/80 font-mono text-[10px] text-amber-400">
+              SWAP: CAD RENDER / PHOTO
+            </span>
+            <span class="absolute top-3 left-3 z-10 px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/30 font-mono text-[10px] text-cyan-300">
+              FIG 01. CYCLOIDAL-ARM
+            </span>
+            <!-- Custom Engineering Schematic SVG -->
+            <svg class="w-full h-full p-6 text-cyan-400/80 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="20" y1="155" x2="340" y2="155" stroke="#27272a" stroke-width="2"/>
+              <rect x="65" y="135" width="70" height="20" rx="3" stroke="#38bdf8" stroke-width="1.5" fill="#0c4a6e" fill-opacity="0.25"/>
+              <circle cx="100" cy="122" r="14" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <circle cx="100" cy="122" r="6" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="2 2"/>
+              <!-- Arm Link 1 -->
+              <path d="M100 122 L165 55" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+              <path d="M100 122 L165 55" stroke="#38bdf8" stroke-width="2"/>
+              <!-- Elbow Cycloidal Joint -->
+              <circle cx="165" cy="55" r="12" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <circle cx="165" cy="55" r="5" stroke="#fbbf24" stroke-width="1.5"/>
+              <!-- Arm Link 2 -->
+              <path d="M165 55 L255 72" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+              <path d="M165 55 L255 72" stroke="#38bdf8" stroke-width="2"/>
+              <!-- Differential Bevel Wrist -->
+              <rect x="250" y="62" width="22" height="20" rx="3" stroke="#fbbf24" stroke-width="1.5" fill="#09090b"/>
+              <path d="M272 67 L292 60 M272 77 L292 84" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+              <!-- Dimension callouts -->
+              <text x="195" y="36" fill="#71717a" font-family="monospace" font-size="9">5-DOF / NEMA 17</text>
+              <text x="195" y="48" fill="#38bdf8" font-family="monospace" font-size="9">BEVEL WRIST + GT3</text>
+            </svg>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="text-xs font-mono text-cyan-400 mb-1">Wake Forest University Optics Lab</div>
+            <h3 class="text-lg font-bold text-white mb-2.5 group-hover:text-cyan-300 transition">
+              5-DOF Cycloidal Robotic Arm
+            </h3>
+            <p class="text-sm text-zinc-300 leading-relaxed mb-5 flex-1">
+              Custom 5-axis robotic manipulator engineered for automated optics laboratory setups, featuring 3D-printed cycloidal gearboxes, GT3 belt drives, and a bevel-gear differential wrist.
+            </p>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Onshape</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Cycloidal Drives</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">NEMA 17</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Raspberry Pi 4</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Mechatronics</span>
+            </div>
+
+            <button onclick="openProjectModal(0)" class="w-full py-2.5 px-4 rounded-xl bg-zinc-900 hover:bg-cyan-500/15 border border-zinc-700 hover:border-cyan-500/50 text-sm font-medium text-cyan-300 transition flex items-center justify-center gap-2">
+              <span>View Technical Details</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: FTC Team 47 Beavers -->
+        <article class="group rounded-2xl bg-bgCard border border-zinc-800 hover:border-amber-500/50 transition-all duration-200 flex flex-col overflow-hidden shadow-xl shadow-black/20">
+          <div class="project-media relative h-52 bg-zinc-950 border-b border-zinc-800 flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-md bg-zinc-900/90 border border-zinc-700/80 font-mono text-[10px] text-amber-400">
+              SWAP: ROBOT PHOTO / CAD
+            </span>
+            <span class="absolute top-3 left-3 z-10 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 font-mono text-[10px] text-amber-300">
+              FIG 02. FTC-47-CHASSIS
+            </span>
+            <!-- Custom Mecanum & Flywheel Schematic SVG -->
+            <svg class="w-full h-full p-6 text-amber-400/80 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Chassis Top-Down Frame -->
+              <rect x="75" y="42" width="130" height="96" rx="6" stroke="#fbbf24" stroke-width="1.5" fill="#78350f" fill-opacity="0.18"/>
+              <rect x="92" y="55" width="96" height="70" rx="3" stroke="#52525b" stroke-width="1" stroke-dasharray="3 3"/>
+              <!-- 4 Mecanum Wheels -->
+              <rect x="65" y="48" width="12" height="26" rx="2" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <rect x="65" y="106" width="12" height="26" rx="2" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <rect x="203" y="48" width="12" height="26" rx="2" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <rect x="203" y="106" width="12" height="26" rx="2" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <!-- Dual Flywheel Shooter -->
+              <circle cx="125" cy="90" r="14" stroke="#fbbf24" stroke-width="1.5"/>
+              <circle cx="155" cy="90" r="14" stroke="#fbbf24" stroke-width="1.5"/>
+              <path d="M140 112 L140 50" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <polygon points="140,44 136,52 144,52" fill="#38bdf8"/>
+              <!-- Telemetry Labels -->
+              <text x="232" y="68" fill="#fbbf24" font-family="monospace" font-size="9">1.2 m/s DRIVE</text>
+              <text x="232" y="83" fill="#38bdf8" font-family="monospace" font-size="9">3 SHOTS / 0.2s</text>
+              <text x="232" y="98" fill="#a1a1aa" font-family="monospace" font-size="9">-40% MASS</text>
+              <text x="232" y="113" fill="#71717a" font-family="monospace" font-size="9">WORLDS 3RD DESIGN</text>
+            </svg>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="text-xs font-mono text-amber-400 mb-1">2026 FIRST World Championship &bull; Houston</div>
+            <h3 class="text-lg font-bold text-white mb-2.5 group-hover:text-amber-300 transition">
+              FTC Team 47 Beavers — Competition Robot
+            </h3>
+            <p class="text-sm text-zinc-300 leading-relaxed mb-5 flex-1">
+              Captain and Design Lead for a 5-person custom design team; placed 13th in division and won the 3rd-place Design Award at the 2026 FIRST World Championship in Houston.
+            </p>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Onshape</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Kinematics</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Rapid Prototyping</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">3D Printing</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Team Captain</span>
+            </div>
+
+            <button onclick="openProjectModal(1)" class="w-full py-2.5 px-4 rounded-xl bg-zinc-900 hover:bg-amber-500/15 border border-zinc-700 hover:border-amber-500/50 text-sm font-medium text-amber-300 transition flex items-center justify-center gap-2">
+              <span>View Technical Details</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- PROJECT 3: Portable UV-C Self-Purifying Water Bottle -->
+        <article class="group rounded-2xl bg-bgCard border border-zinc-800 hover:border-cyan-500/50 transition-all duration-200 flex flex-col overflow-hidden shadow-xl shadow-black/20">
+          <div class="project-media relative h-52 bg-zinc-950 border-b border-zinc-800 flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-md bg-zinc-900/90 border border-zinc-700/80 font-mono text-[10px] text-amber-400">
+              SWAP: PROTOTYPE PHOTO
+            </span>
+            <span class="absolute top-3 left-3 z-10 px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/30 font-mono text-[10px] text-cyan-300">
+              FIG 03. UVC-PURIFIER
+            </span>
+            <!-- Custom UV-C Bottle Cross-Section SVG -->
+            <svg class="w-full h-full p-6 text-cyan-400/80 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Bottle Body -->
+              <rect x="115" y="45" width="54" height="108" rx="10" stroke="#38bdf8" stroke-width="1.5" fill="#0c4a6e" fill-opacity="0.18"/>
+              <!-- UV-C Cap Module -->
+              <rect x="120" y="26" width="44" height="19" rx="4" stroke="#fbbf24" stroke-width="1.5" fill="#09090b"/>
+              <!-- UV-C Rays -->
+              <path d="M142 45 L124 125 M142 45 L142 135 M142 45 L160 125" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <!-- Aeration Bubbles -->
+              <circle cx="133" cy="135" r="3" stroke="#38bdf8" stroke-width="1.2"/>
+              <circle cx="148" cy="122" r="2.5" stroke="#38bdf8" stroke-width="1.2"/>
+              <circle cx="138" cy="110" r="2" stroke="#38bdf8" stroke-width="1.2"/>
+              <!-- Labels -->
+              <text x="190" y="52" fill="#fbbf24" font-family="monospace" font-size="9">265nm UV-C LED CAP</text>
+              <text x="190" y="75" fill="#c084fc" font-family="monospace" font-size="9">STERILIZATION CONE</text>
+              <text x="190" y="98" fill="#38bdf8" font-family="monospace" font-size="9">ACTIVE AERATION</text>
+              <text x="190" y="121" fill="#a1a1aa" font-family="monospace" font-size="9">LAB BIO-VALIDATED</text>
+            </svg>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="text-xs font-mono text-cyan-400 mb-1">Hardware Prototype &amp; Microbiological Testing</div>
+            <h3 class="text-lg font-bold text-white mb-2.5 group-hover:text-cyan-300 transition">
+              Portable UV-C Self-Purifying Water Bottle
+            </h3>
+            <p class="text-sm text-zinc-300 leading-relaxed mb-5 flex-1">
+              CAD-modeled, 3D-printed, and lab-tested portable water purification system integrating a physical filtration cap, UV-C LED sterilization circuit, and active aeration.
+            </p>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Onshape</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">UV-C Circuitry</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Fluid/Aeration Design</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Lab Validation</span>
+            </div>
+
+            <button onclick="openProjectModal(2)" class="w-full py-2.5 px-4 rounded-xl bg-zinc-900 hover:bg-cyan-500/15 border border-zinc-700 hover:border-cyan-500/50 text-sm font-medium text-cyan-300 transition flex items-center justify-center gap-2">
+              <span>View Technical Details</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- PROJECT 4: UV-A Imaging Box & Faded Receipt Recovery -->
+        <article class="group rounded-2xl bg-bgCard border border-zinc-800 hover:border-amber-500/50 transition-all duration-200 flex flex-col overflow-hidden shadow-xl shadow-black/20">
+          <div class="project-media relative h-52 bg-zinc-950 border-b border-zinc-800 flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-md bg-zinc-900/90 border border-zinc-700/80 font-mono text-[10px] text-amber-400">
+              SWAP: GUI / UV SCAN
+            </span>
+            <span class="absolute top-3 left-3 z-10 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 font-mono text-[10px] text-amber-300">
+              FIG 04. UVA-CV-PIPELINE
+            </span>
+            <!-- Custom Optical Box & Spectral Signal SVG -->
+            <svg class="w-full h-full p-6 text-amber-400/80 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Optical Enclosure -->
+              <rect x="45" y="38" width="110" height="104" rx="4" stroke="#71717a" stroke-width="1.5" fill="#18181b"/>
+              <!-- Camera Lens Top -->
+              <rect x="88" y="30" width="24" height="10" rx="2" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <!-- UV-A Emitters -->
+              <path d="M55 55 L92 125 M145 55 L108 125" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <!-- Receipt Sample -->
+              <rect x="75" y="124" width="50" height="8" rx="1" fill="#fbbf24" fill-opacity="0.4" stroke="#fbbf24" stroke-width="1"/>
+              <!-- Arrow to CV Pipeline -->
+              <path d="M165 90 L195 90" stroke="#38bdf8" stroke-width="1.5"/>
+              <polygon points="198,90 191,86 191,94" fill="#38bdf8"/>
+              <!-- Recovered Signal Waveform / Matrix -->
+              <rect x="206" y="45" width="112" height="90" rx="4" stroke="#38bdf8" stroke-width="1.5" fill="#09090b"/>
+              <path d="M216 105 Q232 60, 248 95 T280 75 T308 92" stroke="#38bdf8" stroke-width="1.8" fill="none"/>
+              <text x="216" y="62" fill="#fbbf24" font-family="monospace" font-size="8">FFT + PCA / MNF / SAM</text>
+              <text x="216" y="124" fill="#a1a1aa" font-family="monospace" font-size="8">TEXT SNR RECOVERED</text>
+            </svg>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="text-xs font-mono text-amber-400 mb-1">Optical Hardware &amp; Multispectral Signal Processing</div>
+            <h3 class="text-lg font-bold text-white mb-2.5 group-hover:text-amber-300 transition">
+              UV-A Imaging Box &amp; Faded Receipt Recovery
+            </h3>
+            <p class="text-sm text-zinc-300 leading-relaxed mb-5 flex-1">
+              Custom UV-A optical enclosure paired with a Python and Qt Creator computer vision pipeline to enhance and recover faded text on thermal receipts.
+            </p>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Qt Creator</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Computer Vision</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">Optical Hardware</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 font-mono text-[11px] text-zinc-300">NumPy</span>
+            </div>
+
+            <button onclick="openProjectModal(3)" class="w-full py-2.5 px-4 rounded-xl bg-zinc-900 hover:bg-amber-500/15 border border-zinc-700 hover:border-amber-500/50 text-sm font-medium text-amber-300 transition flex items-center justify-center gap-2">
+              <span>View Technical Details</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EXPERIENCE & LEADERSHIP SECTION
+    ==================================================================== -->
+    <section id="experience" class="py-16 border-b border-zinc-800/80">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-wider text-amber-400">02 // Industry &amp; Community Impact</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Experience &amp; Leadership</h2>
+      </div>
+
+      <div class="relative border-l border-zinc-800 ml-3 sm:ml-4 space-y-8">
+
+        <!-- Item 1: Temple Allen Industries -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-cyan-400 ring-4 ring-bgBase"></span>
+          <div class="p-6 rounded-2xl bg-bgCard border border-zinc-800/90 hover:border-zinc-700 transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+              <h3 class="text-lg font-bold text-white">Mechanical Engineering Intern — Temple Allen Industries</h3>
+              <span class="font-mono text-xs text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 px-2.5 py-1 rounded-md w-fit">
+                June 2026 – Present &bull; Rockville, MD
+              </span>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              Designed custom alignment fixtures and mechanical stops in CAD for robotic end-effectors; assembled mechanical and pneumatic subsystems for EMMA automated surface-preparation systems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2: MoCo Robo Alliance -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-amber-400 ring-4 ring-bgBase"></span>
+          <div class="p-6 rounded-2xl bg-bgCard border border-zinc-800/90 hover:border-zinc-700 transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+              <h3 class="text-lg font-bold text-white">Founder &amp; Lead — MoCo Robo Alliance</h3>
+              <span class="font-mono text-xs text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2.5 py-1 rounded-md w-fit">
+                2026 – Present &bull; Montgomery County, MD
+              </span>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              Unified 14 Montgomery County robotics teams; authored a county-wide STEM policy whitepaper and testified before the Board of Education, securing a <span class="text-white font-semibold">$500,000–$600,000 county STEM budget allocation</span>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3: FTC Team 13100 -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-500 ring-4 ring-bgBase"></span>
+          <div class="p-6 rounded-2xl bg-bgCard border border-zinc-800/90 hover:border-zinc-700 transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+              <h3 class="text-lg font-bold text-white">Outreach &amp; Business Lead / CAD Camp Instructor — FTC Team 13100</h3>
+              <span class="font-mono text-xs text-zinc-400 bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded-md w-fit">
+                Montgomery County, MD
+              </span>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              Secured $6,000+ in corporate engineering sponsorships, organized multi-day Onshape CAD bootcamps for rookie teammates, and led hands-on STEM workshops for 1,000+ local students.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TECHNICAL SKILLS STRIP
+    ==================================================================== -->
+    <section id="skills" class="py-16 border-b border-zinc-800/80">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-wider text-cyan-400">03 // Engineering Stack</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Technical Skills &amp; Tools</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Category 1: CAD & Manufacturing -->
+        <div class="p-6 rounded-2xl bg-bgCard border border-zinc-800">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-sm bg-cyan-400"></span>
+            <h3 class="font-mono text-sm font-semibold text-white uppercase tracking-wide">CAD &amp; Manufacturing</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Onshape</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">SolidWorks</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Autodesk Fusion</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Bambu Studio</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">FDM 3D Printing</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Laser Cutting</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Hardware & Embedded -->
+        <div class="p-6 rounded-2xl bg-bgCard border border-zinc-800">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-sm bg-amber-400"></span>
+            <h3 class="font-mono text-sm font-semibold text-white uppercase tracking-wide">Hardware &amp; Embedded</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Raspberry Pi</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">NEMA 17 Steppers</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">TMC2209 Drivers</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">REV Encoders</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Pneumatics</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">24V Power Systems</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Programming & Analysis -->
+        <div class="p-6 rounded-2xl bg-bgCard border border-zinc-800">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-sm bg-cyan-400"></span>
+            <h3 class="font-mono text-sm font-semibold text-white uppercase tracking-wide">Programming &amp; Analysis</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Python</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">NumPy</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">OpenCV / Signal Proc.</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">RPi.GPIO</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Qt Creator</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Java</span>
+            <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT / FOOTER SECTION
+    ==================================================================== -->
+    <footer id="contact" class="py-16">
+      <div class="rounded-2xl bg-bgCard border border-zinc-800 p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="font-mono text-xs text-cyan-400 uppercase tracking-wider">04 // Connect</span>
+          <h2 class="text-2xl font-bold text-white mt-1">Let's Talk Engineering</h2>
+          <p class="text-sm text-zinc-400 mt-2 max-w-md">
+            Open to summer research and engineering internships in mechanical design, robotics, and embedded systems. Based in Germantown, MD.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
+          <!-- Copy Email Button with toast feedback -->
+          <button onclick="copyEmail()" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-sm font-mono text-zinc-200 transition flex items-center justify-center gap-2">
+            <span id="email-display">samarth@example.com</span>
+            <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </button>
+
+          <a href="mailto:samarth@example.com" class="px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 font-semibold text-sm transition text-center">
+            Send Email
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-500 font-mono gap-2">
+        <span>&copy; 2026 Samarth Korada &bull; Poolesville HS SMCS Magnet</span>
+        <span>Built for Mechanical, Electrical &amp; Robotics Engineering</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ===================================================================
+       INTERACTIVE TECHNICAL DETAILS MODAL
+  ==================================================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm" onclick="closeProjectModal(event)">
+    <div class="relative w-full max-w-2xl rounded-2xl bg-bgElevated border border-zinc-700 shadow-2xl overflow-hidden" onclick="event.stopPropagation()">
+      <!-- Modal Header -->
+      <div class="px-6 py-5 border-b border-zinc-800 flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-subtitle" class="font-mono text-xs text-cyan-400"></span>
+          <h3 id="modal-title" class="text-xl font-bold text-white mt-0.5"></h3>
+        </div>
+        <button onclick="closeProjectModal()" class="p-1.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white border border-zinc-700 transition" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-zinc-400 mb-2">System Overview</h4>
+          <p id="modal-summary" class="text-sm text-zinc-200 leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-zinc-950/80 border border-zinc-800">
+          <h4 class="font-mono text-xs uppercase tracking-wider text-amber-400 mb-2">Engineering &amp; Hardware Specifications</h4>
+          <ul id="modal-specs" class="space-y-2 text-sm text-zinc-300 list-disc list-inside"></ul>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-zinc-400 mb-2">Technologies &amp; Subsystems</h4>
+          <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 bg-zinc-950/60 border-t border-zinc-800 flex justify-end">
+        <button onclick="closeProjectModal()" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-sm font-medium text-white transition">
+          Close Specifications
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Notification Toast -->
+  <div id="copy-toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-zinc-900 border border-cyan-500/40 text-cyan-300 font-mono text-xs shadow-lg opacity-0 pointer-events-none transition-opacity duration-200">
+    Email copied to clipboard!
+  </div>
+
+  <!-- ===================================================================
+       JAVASCRIPT: Project Modal Data & Interactions
+  ==================================================================== -->
+  <script>
+    const projectData = [
+      {
+        subtitle: "Wake Forest University Optics Lab",
+        title: "5-DOF Cycloidal Robotic Arm",
+        summary: "Custom 5-axis robotic manipulator engineered for automated optics laboratory setups, featuring 3D-printed cycloidal gearboxes, GT3 belt drives, and a bevel-gear differential wrist.",
+        specs: [
+          "Actuated by five NEMA 17 stepper motors driven via silent TMC2209 stepper drivers.",
+          "Custom 3D-printed cycloidal reducers paired with GT3 timing belt drives for low-backlash positioning.",
+          "Compact bevel-gear differential wrist enabling coupled pitch and roll kinematics at the end-effector.",
+          "Closed-loop angular feedback via REV Through Bore Encoders.",
+          "24V power distribution architecture regulated by a 350W Mean Well industrial power supply and controlled via Raspberry Pi 4."
+        ],
+        tags: ["Onshape", "Cycloidal Drives", "NEMA 17", "TMC2209", "REV Encoders", "Raspberry Pi 4", "24V Power"]
+      },
+      {
+        subtitle: "2026 FIRST World Championship • Houston (3rd-Place Design Award)",
+        title: "FTC Team 47 Beavers — Competition Robot",
+        summary: "Captain and Design Lead for a 5-person custom design team; placed 13th in division and won the 3rd-place Design Award at the 2026 FIRST World Championship in Houston.",
+        specs: [
+          "Optimized mecanum drivetrain kinematics in Onshape, achieving a sustained 1.2 m/s top drive speed.",
+          "Engineered a rapid-fire dual-flywheel shooter capable of launching 3 game elements in 0.2 seconds.",
+          "Reduced overall robot mass by 40% by integrating 6,000 RPM motors and topology-conscious pocketed plates.",
+          "Compressed full CAD-to-competition build timeline by 2 weeks through modular subassembly design."
+        ],
+        tags: ["Onshape", "Kinematics", "Mecanum Drivetrain", "Dual-Flywheel", "Rapid Prototyping", "3D Printing", "Team Captain"]
+      },
+      {
+        subtitle: "Hardware Prototype & Microbiological Lab Validation",
+        title: "Portable UV-C Self-Purifying Water Bottle",
+        summary: "CAD-modeled, 3D-printed, and lab-tested portable water purification system integrating a physical filtration cap, UV-C LED sterilization circuit, and active aeration.",
+        specs: [
+          "Modeled multi-stage physical filtration cap and watertight sealing geometry end-to-end in Onshape.",
+          "Integrated a custom UV-C LED driver circuit engineered for germicidal wavelength exposure inside the vessel.",
+          "Designed an active aeration subsystem to improve water oxygenation and mixing during sterilization cycles.",
+          "Fabricated via multi-material 3D printing and validated pathogen reduction through microbiological lab testing."
+        ],
+        tags: ["Onshape", "UV-C Circuitry", "Fluid/Aeration Design", "Multi-Material 3D Printing", "Lab Validation"]
+      },
+      {
+        subtitle: "Optical Hardware & Multispectral Image Processing",
+        title: "UV-A Imaging Box & Faded Receipt Recovery Software",
+        summary: "Custom UV-A optical enclosure paired with a Python and Qt Creator computer vision pipeline to enhance and recover faded text on thermal receipts.",
+        specs: [
+          "Designed a light-isolated UV-A excitation enclosure to induce fluorescence in degraded thermal paper coatings.",
+          "Built a cross-platform desktop GUI in Qt Creator backed by a Python and NumPy processing engine.",
+          "Implemented spatial and frequency-domain enhancement: Histogram Equalization, 2D Fourier Transform, Laplacian Convolution, and High-Pass Filters.",
+          "Applied hyperspectral dimensionality and target-detection algorithms including PCA, Minimum Noise Fraction (MNF), and Spectral Angle Mapper (SAM)."
+        ],
+        tags: ["Python", "Qt Creator", "NumPy", "FFT / Laplacian", "PCA & MNF", "Spectral Angle Mapper", "Optical Hardware"]
+      }
+    ];
+
+    const modal = document.getElementById("project-modal");
+    const modalSubtitle = document.getElementById("modal-subtitle");
+    const modalTitle = document.getElementById("modal-title");
+    const modalSummary = document.getElementById("modal-summary");
+    const modalSpecs = document.getElementById("modal-specs");
+    const modalTags = document.getElementById("modal-tags");
+
+    function openProjectModal(index) {
+      const project = projectData[index];
+      if (!project) return;
+
+      modalSubtitle.textContent = project.subtitle;
+      modalTitle.textContent = project.title;
+      modalSummary.textContent = project.summary;
+
+      modalSpecs.innerHTML = project.specs
+        .map(spec => `<li class="leading-relaxed">${spec}</li>`)
+        .join("");
+
+      modalTags.innerHTML = project.tags
+        .map(tag => `<span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-700 font-mono text-xs text-cyan-300">${tag}</span>`)
+        .join("");
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeProjectModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    // Close modal on Escape key
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !modal.classList.contains("hidden")) {
+        closeProjectModal();
+      }
+    });
+
+    // Copy email helper using execCommand fallback for universal iframe/browser support
+    function copyEmail() {
+      const emailText = document.getElementById("email-display").textContent.trim();
+      const tempInput = document.createElement("textarea");
+      tempInput.value = emailText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+        const toast = document.getElementById("copy-toast");
+        toast.classList.remove("opacity-0");
+        setTimeout(() => toast.classList.add("opacity-0"), 2200);
+      } catch (err) {
+        console.error("Copy failed", err);
+      }
+      document.body.removeChild(tempInput);
+    }
+  </script>
+</body>
+</html>
